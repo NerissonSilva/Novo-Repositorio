@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script id="lauch3.json" type="application/json">
+      
+{
+  "name": "meu-projeto-node",
+  "version": "1.0.0",
+  "description": "Projeto com Helmet e Vitest",
+  "main": "index.js",
+  "type": "module",     // use "commonjs" se preferir require()/CJS
+  "scripts": {
+    "start": "node index.js",
+    "test": "vitest",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "helmet": "^7.0.0",
+    "express": "^4.18.0"
+  },
+  "devDependencies": {
+    "vitest": "^1.0.0"
+  },
+  "license": "MIT"
+}
+
+</script>
+
+
+    <div class="container">
+        <h1>Cadastro de Usuário</h1>
+
+        <form action="/processar_cadastro" method="post">
+            
+            <div class="input-box">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" required placeholder="Digite seu nome">
+            </div>
+
+            <div class="input-box">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required placeholder="Digite seu e-mail">
+            </div>
+
+            <div class="input-box">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" required placeholder="Digite sua senha">
+            </div>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
